@@ -18,7 +18,7 @@ We work on foundational infrastructure: the protocols, systems, and technologies
 
 ## Projects
 
-Work in progress. Stables is the main contribution.
+Work in progress.
 
 - **Stables** (in testing): a banking system merchants own. Self-custodial payments on the Minima blockchain, now in testing. [stablescouncil.org](https://stablescouncil.org/)
 - **Minima Bay** (in development): real decentralised finance on Minima, with your assets in your own hands. [minimabay.org](https://minimabay.org/)
