@@ -404,6 +404,44 @@
       font-size: 0.9rem;
     }
 
+    /* EN | FR switch, top right above the hero */
+    .lang-row {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      background: rgba(13, 10, 12, 0.55);
+    }
+
+    .lang-switch button {
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 4px 12px;
+      min-height: 32px;
+      cursor: pointer;
+    }
+
+    .lang-switch button:hover,
+    .lang-switch button:focus-visible {
+      color: var(--text);
+    }
+
+    .lang-switch button[aria-pressed="true"] {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
     @media (max-width: 980px) {
       .intro-grid {
         grid-template-columns: 1fr;
@@ -520,10 +558,17 @@
 <body>
   <main id="top">
 
+    <div class="wrap lang-row">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" lang="en" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" lang="fr" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+    </div>
+
     <section class="intro">
       <div class="wrap intro-grid">
         <div class="hero-copy">
-          <h1 data-i18n="hero_title">0xHorizon builds digital infrastructure for real-world coordination.</h1>
+          <h1 data-i18n="hero_title">0xHorizon builds digital infrastructure.</h1>
           <div class="hero-subtitle" data-i18n="hero_subtitle">Digital Assets Development Project</div>
         </div>
         <div class="hero-mark">
@@ -549,37 +594,37 @@
         </div>
         <div class="project-list">
           <a class="project project-main" href="https://stablescouncil.org/" target="_blank" rel="noopener">
-            <h3><img class="project-icon" src="assets/stables-icon.png" width="36" height="36" alt="" />Stables <span class="project-status status-testing">In testing</span></h3>
+            <h3><img class="project-icon" src="assets/stables-icon.png" width="36" height="36" alt="" />Stables <span class="project-status status-testing" data-i18n="status_testing">In testing</span></h3>
             <p data-i18n="stables_text">A banking system merchants own: self-custodial payments on the Minima blockchain, now in testing.</p>
             <span class="project-url">stablescouncil.org</span>
           </a>
           <a class="project" href="https://minimabay.org/" target="_blank" rel="noopener">
-            <h3><img class="project-icon" src="assets/minima-bay-icon.png" width="36" height="36" alt="" />Minima Bay <span class="project-status status-dev">In dev</span></h3>
+            <h3><img class="project-icon" src="assets/minima-bay-icon.png" width="36" height="36" alt="" />Minima Bay <span class="project-status status-dev" data-i18n="status_dev">In dev</span></h3>
             <p data-i18n="bay_text">Real decentralised finance on Minima, with your assets in your own hands.</p>
             <span class="project-url">minimabay.org</span>
           </a>
           <a class="project" href="https://mininotes.org/" target="_blank" rel="noopener">
-            <h3><img class="project-icon" src="assets/mininotes-icon.png" width="36" height="36" alt="" />Mininotes <span class="project-status status-live">Live</span></h3>
+            <h3><img class="project-icon" src="assets/mininotes-icon.png" width="36" height="36" alt="" />Mininotes <span class="project-status status-live" data-i18n="status_live">Live</span></h3>
             <p data-i18n="mininotes_text">A private paper pad for the people close to you. Notes stay sealed from device to device over Maxima.</p>
             <span class="project-url">mininotes.org</span>
           </a>
           <a class="project" href="https://github.com/Charles0xhorizonxyz/minima-venues" target="_blank" rel="noopener">
-            <h3><img class="project-icon" src="assets/minima-venues-icon.png" width="36" height="36" alt="" />Minima Venues <span class="project-status status-beta">Beta</span></h3>
+            <h3><img class="project-icon" src="assets/minima-venues-icon.png" width="36" height="36" alt="" />Minima Venues <span class="project-status status-beta" data-i18n="status_beta">Beta</span></h3>
             <p data-i18n="venues_text">Every MINIMA order book side by side, with a trade ticket and a paper market maker. Runs on your own computer. Free, open source.</p>
-            <span class="project-url">minima-venues on GitHub</span>
+            <span class="project-url" data-i18n="venues_url">minima-venues on GitHub</span>
           </a>
           <a class="project" href="https://charles0xhorizonxyz.github.io/token-furnace-watch/" target="_blank" rel="noopener">
-            <h3><img class="project-icon" src="assets/token-furnace-watch-icon.png" width="36" height="36" alt="" />Token Furnace Watch <span class="project-status status-live">Live</span></h3>
+            <h3><img class="project-icon" src="assets/token-furnace-watch-icon.png" width="36" height="36" alt="" />Token Furnace Watch <span class="project-status status-live" data-i18n="status_live">Live</span></h3>
             <p data-i18n="furnace_text">Which crypto tokens really shrink their supply? A live leaderboard of buyback-and-burn programmes, ranked by net burn per year, with daily phone alerts for your favourites.</p>
-            <span class="project-url">token-furnace-watch on GitHub Pages</span>
+            <span class="project-url" data-i18n="furnace_url">token-furnace-watch on GitHub Pages</span>
           </a>
           <a class="project" href="https://123go.taxi/" target="_blank" rel="noopener">
-            <h3><img class="project-icon" src="assets/123go-taxi-icon.png" width="36" height="36" alt="" />123go.taxi <span class="project-status status-live">Live</span></h3>
+            <h3><img class="project-icon" src="assets/123go-taxi-icon.png" width="36" height="36" alt="" />123go.taxi <span class="project-status status-live" data-i18n="status_live">Live</span></h3>
             <p data-i18n="taxi_text">Turns an address into a QR code a taxi driver scans to start the route in their own navigation app. Free, open source, nothing collected.</p>
             <span class="project-url">123go.taxi</span>
           </a>
           <a class="project" href="https://minima-hub.github.io/" target="_blank" rel="noopener">
-            <h3><img class="project-icon" src="assets/minima-hub-icon.png" width="36" height="36" alt="" />Minima Hub <span class="project-status status-live">Live</span></h3>
+            <h3><img class="project-icon" src="assets/minima-hub-icon.png" width="36" height="36" alt="" />Minima Hub <span class="project-status status-live" data-i18n="status_live">Live</span></h3>
             <p data-i18n="hub_text">The place to keep track of Minima's vibrant ecosystem, with its dApps, nodes, libraries and community in one page.</p>
             <span class="project-url">minima-hub.github.io</span>
           </a>
@@ -595,11 +640,11 @@
         <div class="founder-list">
           <div>
             <h3>Charles Vallée</h3>
-            <p data-i18n="charles_text">Charles brings more than 25 years of experience across traditional finance and international markets. His work is centered on long-term structural thinking, economic systems, and the development of digital infrastructure designed to remain useful over time.</p>
+            <p data-i18n="charles_text">Charles brings more than 25 years of experience across traditional finance and international markets. His work is centered on long-term structural thinking, economic systems, and the development of digital infrastructure designed to remain useful over time. He is a graduate of the Université de Sherbrooke.</p>
           </div>
           <div>
             <h3>Parisa Aghaeinodousti</h3>
-            <p data-i18n="parisa_text">Parisa contributes to the technical side of our projects. She studied computer software technology and holds a master's degree in English language and literature.</p>
+            <p data-i18n="parisa_text">Parisa contributes to the technical side of our projects. She studied computer software technology and holds a master's degree in English language and literature from Kharazmi University in Tehran.</p>
           </div>
         </div>
       </div>
@@ -636,14 +681,14 @@
   </main>
 
   <dialog class="parlons" id="parlons" aria-labelledby="parlons-title">
-    <button class="icon-link parlons-close" type="button" id="parlons-close" aria-label="Close" title="Close">
+    <button class="icon-link parlons-close" type="button" id="parlons-close" aria-label="Close" title="Close" data-i18n-label="close">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
     </button>
     <h3 id="parlons-title">Parlons!</h3>
-    <img class="parlons-qr" src="assets/parlons-qr.svg" width="260" height="260" alt="QR code of Charles's Parlons! address" />
+    <img class="parlons-qr" src="assets/parlons-qr.svg" width="260" height="260" alt="QR code of Charles's Parlons! address" data-i18n-alt="parlons_qr_alt" />
     <div class="parlons-address" id="parlons-address">MxG18HGG6FJ038614Y8CW46US6G20810K0070CD00Z83282G60G1KKU6269GNP2VWBR3TYEMQ7FTWMFJYRF257HSM8P6Q47JGT3FM47QUGNYYC85RREYJ7UHCG6W0510WG83NF6ENP3FJ69235AQJ71PUQEURQ38UTK7GQAAKA836Z034J76C7J0DW5CVUQRG36J8KQ65TE2C0UZB18N542PN0N9G7TZJMSWPES41DQZUUS2EPFECJGSWYD52ESGK10608006DTDJ13@31.125.188.214:8001</div>
-    <button class="parlons-copy" type="button" id="parlons-copy">Copy address</button>
-    <a class="parlons-get" href="https://parlons.info/" target="_blank" rel="noopener">Get Parlons! at parlons.info</a>
+    <button class="parlons-copy" type="button" id="parlons-copy" data-i18n="copy_address">Copy address</button>
+    <a class="parlons-get" data-i18n="parlons_get" href="https://parlons.info/" target="_blank" rel="noopener">Get Parlons! at parlons.info</a>
   </dialog>
 
   <script>
@@ -655,12 +700,17 @@
       document.getElementById('parlons-close').addEventListener('click', function () { box.close(); });
       /* A click on the dimmed area outside the box closes it */
       box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+      /* Button texts follow the page language (see the language script at the end) */
+      function t(key, en) { return window.horizonT ? window.horizonT(key, en) : en; }
       copy.addEventListener('click', function () {
-        function done() { copy.textContent = 'Copied'; setTimeout(function () { copy.textContent = 'Copy address'; }, 2000); }
+        function done() {
+          copy.textContent = t('copy_done', 'Copied');
+          setTimeout(function () { copy.textContent = t('copy_address', 'Copy address'); }, 2000);
+        }
         if (navigator.clipboard) {
-          navigator.clipboard.writeText(address).then(done, function () { copy.textContent = 'Select the address to copy it'; });
+          navigator.clipboard.writeText(address).then(done, function () { copy.textContent = t('copy_select', 'Select the address to copy it'); });
         } else {
-          copy.textContent = 'Select the address to copy it';
+          copy.textContent = t('copy_select', 'Select the address to copy it');
         }
       });
     })();
@@ -669,9 +719,91 @@
   <footer>
     <div class="wrap">
       <div data-i18n="footer_text">Digital infrastructure built for continuity</div>
-      <div class="footer-note">0xHorizon is an independent project.</div>
+      <div class="footer-note" data-i18n="footer_note">0xHorizon is an independent project.</div>
     </div>
   </footer>
+
+  <script>
+    /* English is the text in the page itself; French replaces it by data-i18n key.
+       The choice is remembered; on a first visit, a French browser gets French. */
+    (function () {
+      var NB = ' '; /* no-break space before : ? ! in French */
+      var fr = {
+        hero_title: '0xHorizon construit une infrastructure numérique.',
+        hero_subtitle: 'Projet de développement d’actifs numériques',
+        about_title: 'À propos',
+        about_text: '0xHorizon est un projet d’infrastructure ancré dans la finance décentralisée. Nous pensons que la finance doit offrir un accès égal et libre, la souveraineté de chacun sur ses propres actifs, et un pouvoir placé là où il doit être' + NB + ': entre les mains de tous. La technologie que nous construisons n’est que le moyen d’y parvenir.',
+        projects_title: 'Projets',
+        projects_text: 'Voici les projets auxquels 0xHorizon contribue aujourd’hui.',
+        status_testing: 'En test',
+        status_dev: 'En dév',
+        status_beta: 'Bêta',
+        status_live: 'En ligne',
+        stables_text: 'Un système bancaire qui appartient aux commerçants' + NB + ': des paiements en auto-garde sur la blockchain Minima, actuellement en test.',
+        bay_text: 'Une vraie finance décentralisée sur Minima, avec vos actifs entre vos propres mains.',
+        mininotes_text: 'Un bloc-notes privé, comme du papier, pour vos proches. Les notes restent scellées d’un appareil à l’autre via Maxima.',
+        venues_text: 'Tous les carnets d’ordres MINIMA côte à côte, avec un ticket d’ordre et un teneur de marché fictif. Fonctionne sur votre propre ordinateur. Gratuit, open source.',
+        venues_url: 'minima-venues sur GitHub',
+        furnace_text: 'Quels jetons crypto réduisent vraiment leur offre' + NB + '? Un classement en direct des programmes de rachat et de destruction, trié par destruction nette annuelle, avec des alertes quotidiennes sur votre téléphone pour vos favoris.',
+        furnace_url: 'token-furnace-watch sur GitHub Pages',
+        taxi_text: 'Transforme une adresse en QR code que le chauffeur de taxi scanne pour lancer l’itinéraire dans sa propre application de navigation. Gratuit, open source, aucune donnée collectée.',
+        hub_text: 'L’endroit où suivre l’écosystème foisonnant de Minima, avec ses dApps, ses nœuds, ses bibliothèques et sa communauté réunis sur une seule page.',
+        founders_title: 'Équipe',
+        charles_text: 'Charles apporte plus de 25 ans d’expérience en finance traditionnelle et sur les marchés internationaux. Son travail est centré sur la pensée structurelle de long terme, les systèmes économiques et le développement d’infrastructures numériques. Il est diplômé de l’Université de Sherbrooke.',
+        parisa_text: 'Parisa contribue au volet technique de nos projets. Elle a étudié les technologies du logiciel informatique et est titulaire d’un master en langue et littérature anglaises de l’université Kharazmi de Téhéran.',
+        contact_title: 'Contact',
+        contact_text: 'Pour une collaboration, un échange ou toute autre demande, n’hésitez pas à nous écrire.',
+        footer_text: 'Infrastructure numérique conçue pour durer',
+        footer_note: '0xHorizon est un projet indépendant.',
+        close: 'Fermer',
+        parlons_qr_alt: 'QR code de l’adresse Parlons! de Charles',
+        copy_address: 'Copier l’adresse',
+        copy_done: 'Adresse copiée',
+        copy_select: 'Sélectionnez l’adresse pour la copier',
+        parlons_get: 'Obtenir Parlons! sur parlons.info'
+      };
+
+      var current = 'en';
+      var texts = document.querySelectorAll('[data-i18n]');
+      var alts = document.querySelectorAll('[data-i18n-alt]');
+      var labels = document.querySelectorAll('[data-i18n-label]');
+      var buttons = document.querySelectorAll('.lang-switch button');
+      var en = {};
+      texts.forEach(function (n) { en[n.getAttribute('data-i18n')] = n.textContent; });
+      alts.forEach(function (n) { en[n.getAttribute('data-i18n-alt')] = n.alt; });
+      labels.forEach(function (n) { en[n.getAttribute('data-i18n-label')] = n.getAttribute('aria-label'); });
+
+      function pick(key) { return (current === 'fr' && fr[key]) || en[key]; }
+      window.horizonT = function (key, fallback) {
+        return (current === 'fr' && fr[key]) || fallback;
+      };
+
+      function setLang(lang) {
+        current = lang === 'fr' ? 'fr' : 'en';
+        texts.forEach(function (n) { n.textContent = pick(n.getAttribute('data-i18n')); });
+        alts.forEach(function (n) { n.alt = pick(n.getAttribute('data-i18n-alt')); });
+        labels.forEach(function (n) {
+          var v = pick(n.getAttribute('data-i18n-label'));
+          n.setAttribute('aria-label', v);
+          n.title = v;
+        });
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === current)); });
+        document.documentElement.lang = current;
+      }
+
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          setLang(b.getAttribute('data-lang'));
+          try { localStorage.setItem('0xhorizon-lang', current); } catch (e) {}
+        });
+      });
+
+      var saved = null;
+      try { saved = localStorage.getItem('0xhorizon-lang'); } catch (e) {}
+      var browser = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+      setLang(saved || (/^fr\b/i.test(browser) ? 'fr' : 'en'));
+    })();
+  </script>
 
 </body>
 </html>

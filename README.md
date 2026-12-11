@@ -31,10 +31,10 @@ Work in progress.
 ## Team
 
 **Charles Vallée**  
-Charles brings more than 25 years of experience across traditional finance and international markets. His work is centered on long-term structural thinking, economic systems, and the development of digital infrastructure designed to remain useful over time.
+Charles brings more than 25 years of experience across traditional finance and international markets. His work is centered on long-term structural thinking, economic systems, and the development of digital infrastructure designed to remain useful over time. He is a graduate of the Université de Sherbrooke.
 
 **Parisa Aghaeinodousti**  
-Parisa contributes to the technical side of our projects. She studied computer software technology and holds a master's degree in English language and literature.
+Parisa contributes to the technical side of our projects. She studied computer software technology and holds a master's degree in English language and literature from Kharazmi University in Tehran.
 
 ## Get in Touch
 
