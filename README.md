@@ -24,9 +24,9 @@ Work in progress.
 - **Minima Bay** (in development): real decentralised finance on Minima, with your assets in your own hands. [minimabay.org](https://minimabay.org/)
 - **Mininotes** (live): a private paper pad for the people close to you. Notes stay sealed from device to device over Maxima. [mininotes.org](https://mininotes.org/)
 - **Minima Venues** (beta): every MINIMA order book side by side, with a trade ticket and a paper market maker. Runs on your own computer. Free, open source. [github.com/Charles0xhorizonxyz/minima-venues](https://github.com/Charles0xhorizonxyz/minima-venues)
+- **Token Furnace Watch** (live): which crypto tokens really shrink their supply? A live leaderboard of buyback-and-burn programmes, ranked by net burn per year, with daily phone alerts for your favourites. [charles0xhorizonxyz.github.io/token-furnace-watch](https://charles0xhorizonxyz.github.io/token-furnace-watch/)
 - **123go.taxi** (live): turns an address into a QR code a taxi driver scans to start the route in their own navigation app. Free, open source, nothing collected. [123go.taxi](https://123go.taxi/)
 - **Minima Hub** (live): the place to keep track of Minima's vibrant ecosystem, with its dApps, nodes, libraries and community in one page. [minima-hub.github.io](https://minima-hub.github.io/)
-- **Token Furnace Watch** (live): which crypto tokens really shrink their supply? A live leaderboard of buyback-and-burn programmes, ranked by net burn per year, with daily phone alerts for your favourites. [charles0xhorizonxyz.github.io/token-furnace-watch](https://charles0xhorizonxyz.github.io/token-furnace-watch/)
 
 ## Team
 
