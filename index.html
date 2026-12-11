@@ -275,6 +275,15 @@
       background: rgba(143, 209, 158, 0.14);
     }
 
+    .status-upcoming {
+      color: var(--muted);
+      border: 1px dashed rgba(244, 238, 233, 0.35);
+    }
+
+    /* A project not yet public: no link, so no hover effect */
+    .project-upcoming:hover .project-icon { transform: none; }
+    .project-upcoming:hover h3 { color: inherit; }
+
     .contact-row {
       display: flex;
       align-items: center;
@@ -595,7 +604,7 @@
         <div class="project-list">
           <a class="project project-main" href="https://stablescouncil.org/" target="_blank" rel="noopener">
             <h3><img class="project-icon" src="assets/stables-icon.png" width="36" height="36" alt="" />Stables <span class="project-status status-testing" data-i18n="status_testing">In testing</span></h3>
-            <p data-i18n="stables_text">A banking system merchants own: self-custodial payments on the Minima blockchain, now in testing.</p>
+            <p data-i18n="stables_text">A banking system merchants own: self-custodial payments. Be your bank.</p>
             <span class="project-url">stablescouncil.org</span>
           </a>
           <a class="project" href="https://minimabay.org/" target="_blank" rel="noopener">
@@ -623,6 +632,14 @@
             <p data-i18n="taxi_text">Turns an address into a QR code a taxi driver scans to start the route in their own navigation app. Free, open source, nothing collected.</p>
             <span class="project-url">123go.taxi</span>
           </a>
+          <div class="project project-upcoming">
+            <h3><img class="project-icon" src="assets/mon-bas-de-laine-icon.png" width="36" height="36" alt="" />Mon bas de laine <span class="project-status status-upcoming" data-i18n="status_upcoming">Upcoming</span></h3>
+            <p data-i18n="mbdl_text">For Quebecers: what are the pension contributions taken from each paycheck worth today?</p>
+          </div>
+          <div class="project project-upcoming">
+            <h3><img class="project-icon" src="assets/deanalyst-icon.png" width="36" height="36" alt="" />DeAnalyst <span class="project-status status-upcoming" data-i18n="status_upcoming">Upcoming</span></h3>
+            <p data-i18n="deanalyst_text">Value a company's share yourself: set its growth, profitability and required return, and watch the value per share move, with the method explained.</p>
+          </div>
           <a class="project" href="https://minima-hub.github.io/" target="_blank" rel="noopener">
             <h3><img class="project-icon" src="assets/minima-hub-icon.png" width="36" height="36" alt="" />Minima Hub <span class="project-status status-live" data-i18n="status_live">Live</span></h3>
             <p data-i18n="hub_text">The place to keep track of Minima's vibrant ecosystem, with its dApps, nodes, libraries and community in one page.</p>
@@ -640,7 +657,7 @@
         <div class="founder-list">
           <div>
             <h3>Charles Vallée</h3>
-            <p data-i18n="charles_text">Charles brings more than 25 years of experience across traditional finance and international markets. His work is centered on long-term structural thinking, economic systems, and the development of digital infrastructure designed to remain useful over time. He is a graduate of the Université de Sherbrooke.</p>
+            <p data-i18n="charles_text">Charles brings more than 25 years of experience across traditional finance and international markets. His work is centered on long-term structural thinking, economic systems, and the development of digital infrastructure. He holds a master's degree (M.Sc.) in business management, finance, from the Université de Sherbrooke.</p>
           </div>
           <div>
             <h3>Parisa Aghaeinodousti</h3>
@@ -739,7 +756,8 @@
         status_dev: 'En dév',
         status_beta: 'Bêta',
         status_live: 'En ligne',
-        stables_text: 'Un système bancaire qui appartient aux commerçants' + NB + ': des paiements en auto-garde sur la blockchain Minima, actuellement en test.',
+        status_upcoming: 'À venir',
+        stables_text: 'Un système bancaire qui appartient aux commerçants' + NB + ': des paiements en auto-garde. Soyez votre banque.',
         bay_text: 'Une vraie finance décentralisée sur Minima, avec vos actifs entre vos propres mains.',
         mininotes_text: 'Un bloc-notes privé, comme du papier, pour vos proches. Les notes restent scellées d’un appareil à l’autre via Maxima.',
         venues_text: 'Tous les carnets d’ordres MINIMA côte à côte, avec un ticket d’ordre et un teneur de marché fictif. Fonctionne sur votre propre ordinateur. Gratuit, open source.',
@@ -748,8 +766,10 @@
         furnace_url: 'token-furnace-watch sur GitHub Pages',
         taxi_text: 'Transforme une adresse en QR code que le chauffeur de taxi scanne pour lancer l’itinéraire dans sa propre application de navigation. Gratuit, open source, aucune donnée collectée.',
         hub_text: 'L’endroit où suivre l’écosystème foisonnant de Minima, avec ses dApps, ses nœuds, ses bibliothèques et sa communauté réunis sur une seule page.',
+        mbdl_text: 'Pour les Québécois' + NB + ': que valent aujourd’hui les cotisations de retraite prélevées sur chaque paie' + NB + '?',
+        deanalyst_text: 'Évaluez vous-même l’action d’une entreprise' + NB + ': réglez sa croissance, sa rentabilité et le rendement exigé, et voyez la valeur par action évoluer, méthode expliquée à l’appui.',
         founders_title: 'Équipe',
-        charles_text: 'Charles apporte plus de 25 ans d’expérience en finance traditionnelle et sur les marchés internationaux. Son travail est centré sur la pensée structurelle de long terme, les systèmes économiques et le développement d’infrastructures numériques. Il est diplômé de l’Université de Sherbrooke.',
+        charles_text: 'Charles apporte plus de 25 ans d’expérience en finance traditionnelle et sur les marchés internationaux. Son travail est centré sur la pensée structurelle de long terme, les systèmes économiques et le développement d’infrastructures numériques. Il est titulaire d’une maîtrise (M.Sc.) en gestion, finance, de l’Université de Sherbrooke.',
         parisa_text: 'Parisa contribue au volet technique de nos projets. Elle a étudié les technologies du logiciel informatique et est titulaire d’un master en langue et littérature anglaises de l’université Kharazmi de Téhéran.',
         contact_title: 'Contact',
         contact_text: 'Pour une collaboration, un échange ou toute autre demande, n’hésitez pas à nous écrire.',
