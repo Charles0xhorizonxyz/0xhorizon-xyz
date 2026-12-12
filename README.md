@@ -26,7 +26,7 @@ Work in progress.
 - **Minima Venues** (beta): every MINIMA order book side by side, with a trade ticket and a paper market maker. Runs on your own computer. Free, open source. [github.com/Charles0xhorizonxyz/minima-venues](https://github.com/Charles0xhorizonxyz/minima-venues)
 - **Token Furnace Watch** (live): which crypto tokens really shrink their supply? A live leaderboard of buyback-and-burn programmes, ranked by net burn per year, with daily phone alerts for your favourites. [charles0xhorizonxyz.github.io/token-furnace-watch](https://charles0xhorizonxyz.github.io/token-furnace-watch/)
 - **123go.taxi** (live): turns an address into a QR code a taxi driver scans to start the route in their own navigation app. Free, open source, nothing collected. [123go.taxi](https://123go.taxi/)
-- **Mon bas de laine** (upcoming): for Quebecers, what are the pension contributions taken from each paycheck worth today?
+- **Mon bas de laine** (live): for Quebecers, what are the pension contributions taken from each paycheck worth today? [monbasdelaine.org](https://monbasdelaine.org/)
 - **DeAnalyst** (upcoming): value a company's share yourself. Set its growth, profitability and required return, and watch the value per share move, with the method explained.
 - **Minima Hub** (live): the place to keep track of Minima's vibrant ecosystem, with its dApps, nodes, libraries and community in one page. [minima-hub.github.io](https://minima-hub.github.io/)
 
