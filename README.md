@@ -22,7 +22,7 @@ Work in progress.
 
 - **Stables** (in testing): a banking system merchants own. Self-custodial payments. Be your bank. [stablescouncil.org](https://stablescouncil.org/)
 - **Minima Bay** (in development): real decentralised finance on Minima, with your assets in your own hands. [minimabay.org](https://minimabay.org/)
-- **Minima Venues** (beta): every MINIMA order book side by side, with a trade ticket and a paper market maker. Runs on your own computer. Free, open source. [github.com/Charles0xhorizonxyz/minima-venues](https://github.com/Charles0xhorizonxyz/minima-venues)
+- **Minima Venues** (beta): every MINIMA order book side by side, with a trade ticket and a market maker. Runs on your own computer. Free, open source. [github.com/Charles0xhorizonxyz/minima-venues](https://github.com/Charles0xhorizonxyz/minima-venues)
 - **Minima Hub** (live): the place to keep track of Minima's vibrant ecosystem, with its dApps, nodes, libraries and community in one page. [minima-hub.github.io](https://minima-hub.github.io/)
 - **Mininotes** (live): a private paper pad for the people close to you. Notes stay sealed from device to device over Maxima. [mininotes.org](https://mininotes.org/)
 - **DeAnalyst** (beta): value a company's share yourself. Set its growth, profitability and required return, and watch the value per share move, with the method explained. [deanalyst.org](https://deanalyst.org/)
